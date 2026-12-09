@@ -77,3 +77,6 @@ DerivedDataCache/*
 /.mcp.json
 /AGENTS.md
 /CLAUDE.md
+
+# Local Blueprint text exports
+/BlueprintExports/
